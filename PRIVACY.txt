@@ -1,0 +1,108 @@
+MODBUS BACNET GATEWAY
+PRIVACY NOTICE
+
+Effective December 16, 2026
+
+This notice explains what the Modbus BACnet Gateway program (the
+"Software") does with data. The Software is published by MS (the
+"Publisher").
+
+1. IN SHORT
+
+The Software sends no data to the Publisher or to anyone else. It has no
+telemetry, no analytics, no crash reporting to the Publisher, no
+advertising and no tracking, and it does not check for updates.
+Everything it stores stays on the computer where it runs.
+
+2. WHAT THE SOFTWARE STORES ON YOUR COMPUTER
+
+The Software keeps the following in its configuration folder on the
+computer where it runs (on Windows, %AppData%\ModbusBACnetGateway in the
+profile of the user who runs it, or who installed the Windows service):
+
+- the configuration: devices, registers, BACnet objects, mappings and
+  settings;
+
+- user accounts, if you create them: user names, roles and salted
+  password hashes (not the passwords themselves);
+
+- the audit log, which records who changed what: time, user name, the
+  network address of the browser and the change;
+
+- the program log and, if the program ever ends unexpectedly, a crash
+  report;
+
+- trend records, backups and the HTTPS certificate of the program;
+
+- e-mail settings, if you set up e-mail notifications: mail server, user
+  name and password for the mail server, sender and recipients. The
+  password is stored in the file mail.json in the configuration folder;
+  protect access to that folder.
+
+You control this data. You can look at it, copy it and delete it at any
+time. Uninstalling the Software leaves the configuration folder in
+place, so you can delete it yourself when you no longer need it.
+
+3. NETWORK COMMUNICATION
+
+The Software communicates only with what you configure or start:
+
+- Modbus devices over TCP/IP or a serial line (RS485);
+
+- BACnet devices and the BACnet network, including broadcasts such as
+  Who-Is on your local network, BBMDs and foreign device registration;
+
+- Modbus masters and BACnet clients that connect to the gateway;
+
+- web browsers that open the user interface (by default only on the same
+  computer);
+
+- your mail server, if you set up e-mail notifications.
+
+The user interface loads no files from the internet. The built-in demo
+devices answer only on the computer itself (the loopback address).
+
+4. E-MAIL NOTIFICATIONS
+
+If you set up e-mail notifications, the Software sends messages about
+alarms and devices, with names, values and the computer's name, through
+the mail server you choose to the recipients you choose. Those messages
+are then handled by your mail provider under its own terms.
+
+5. YOUR BROWSER
+
+The user interface keeps your preferences (language, appearance, how
+lists are shown, that you accepted the license agreement and that you
+have seen the welcome) in your browser's local storage, a cookie with
+the chosen language, and, when sign-in is used, a session cookie. They
+are used only by the Software and are not used for tracking.
+
+6. DOWNLOADS AND CONTACT
+
+The Software is downloaded from GitHub. GitHub's own privacy statement
+applies to your visit there; the Publisher may see the download counts
+that GitHub shows. If you write to the Publisher by e-mail, your e-mail
+address and message are used only to answer you, and are not sold or
+shared.
+
+7. DATA YOU PROCESS WITH THE SOFTWARE
+
+If you use the Software to process personal data, for example user
+accounts of your staff or e-mail addresses of recipients, you are
+responsible for that processing under the laws that apply to you. The
+Publisher has no access to it.
+
+8. CHILDREN
+
+The Software is a technical tool for professionals and is not directed
+to children.
+
+9. CHANGES
+
+The Publisher may update this notice with new versions of the Software.
+The version that comes with your copy of the Software applies to it.
+
+10. CONTACT
+
+MS
+E-mail: ms.nova61@icloud.com

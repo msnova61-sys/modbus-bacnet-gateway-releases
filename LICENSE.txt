@@ -1,0 +1,276 @@
+MODBUS BACNET GATEWAY
+END USER LICENSE AGREEMENT
+
+Version 1.0, effective December 16, 2026
+Copyright (c) 2026 MS. All rights reserved.
+
+PLEASE READ THIS AGREEMENT CAREFULLY. BY DOWNLOADING, INSTALLING,
+COPYING OR USING THE SOFTWARE, OR BY CLICKING "ACCEPT", "I AGREE" OR A
+SIMILAR BUTTON, YOU AGREE TO BE BOUND BY THIS AGREEMENT. IF YOU DO NOT
+AGREE, DO NOT DOWNLOAD, INSTALL, COPY OR USE THE SOFTWARE. If you accept
+this Agreement on behalf of a company or other organization, you
+represent that you have the authority to bind it, and "you" means that
+organization.
+
+1. DEFINITIONS
+
+"Publisher", "we" and "us" mean MS, the author and owner of the
+Software. "Software" means the Modbus BACnet Gateway program in
+executable form, its installer, its user interface, its documentation
+and any updates that the Publisher makes available, but not the
+Third-Party Components. "Third-Party Components" means the open-source
+software included with the Software and listed in the file
+THIRD-PARTY-NOTICES.txt.
+
+2. LICENSE
+
+Subject to your compliance with this Agreement, the Publisher grants you
+a free of charge, non-exclusive, non-transferable, non-sublicensable and
+revocable license to:
+
+(a) install and use the Software on any number of computers, for any
+    lawful purpose, including commercial purposes; and
+
+(b) make copies of the unmodified Software, including its installer, as
+    reasonably needed for that use and for backup, including copies
+    installed on computers that you operate or maintain for others,
+    provided that no fee is charged for the Software itself and that
+    every user of such a copy is bound by this Agreement.
+
+3. RESTRICTIONS
+
+Except as expressly permitted by this Agreement, or by applicable law
+that cannot be waived by contract, you must not:
+
+(a) reverse engineer, decompile, disassemble or otherwise attempt to
+    derive the source code, algorithms or internal structure of the
+    Software;
+
+(b) modify, adapt, translate or create derivative works of the Software;
+
+(c) sell, resell, rent, lease, lend or sublicense the Software, or
+    charge any fee for the Software itself (you may charge for your own
+    services, such as installation, configuration or support);
+
+(d) publish or distribute the Software, or any modified copy of it, on
+    websites, file-sharing services, software catalogs or app stores, or
+    distribute it in any other way than allowed in Section 2(b); please
+    refer others to the Publisher's official download page instead;
+
+(e) remove, alter or obscure any copyright, trademark or other notice,
+    or this Agreement, in or on the Software;
+
+(f) use the Software in violation of any law or of the rights of others,
+    or to access devices, systems or networks that you are not
+    authorized to access; or
+
+(g) circumvent any technical limitation of the Software.
+
+These restrictions do not apply to a Third-Party Component to the extent
+that its license grants you broader rights.
+
+4. OWNERSHIP
+
+The Software is licensed, not sold. The Publisher and its licensors keep
+all right, title and interest in and to the Software, including all
+copyrights and other intellectual property rights. The source code of
+the Software is not provided and is not licensed to you. All rights not
+expressly granted in this Agreement are reserved.
+
+5. THIRD-PARTY COMPONENTS
+
+The Software includes open-source components that are licensed under
+their own licenses. They are listed, with the full text of their
+licenses, in the file THIRD-PARTY-NOTICES.txt that comes with the
+Software and is shown in the program under Settings > About. Your use of
+these components is governed by their licenses, and nothing in this
+Agreement limits the rights that those licenses give you. Any terms of
+this Agreement that differ from those licenses are offered by the
+Publisher alone, not by the authors of those components.
+
+6. YOUR RESPONSIBILITY AND SAFE USE
+
+The Software reads values from, and writes values to, industrial and
+building automation equipment. A wrong configuration, address, mapping,
+scaling, data type or value can make equipment behave unexpectedly. You
+are solely responsible for:
+
+(a) deciding whether the Software is suitable for your purpose;
+
+(b) configuring the Software, and checking every setting, mapping and
+    value in a safe test setup before you use it with equipment in
+    operation;
+
+(c) the security of your computers, networks and equipment (the Modbus
+    and BACnet protocols have no protection of their own against
+    unauthorized access);
+
+(d) keeping backups of your configuration and data; and
+
+(e) complying with the laws, codes, standards and safety rules that
+    apply to your installation.
+
+Only qualified persons should configure the Software or connect it to
+equipment.
+
+7. NO HIGH-RISK USE
+
+The Software is not designed, intended, certified or warranted for use
+in hazardous environments or in applications that require fail-safe
+performance, such as life-safety systems, fire detection, fire alarm or
+smoke control systems, emergency or security systems, medical devices or
+patient care, nuclear facilities, the control of aircraft, vehicles or
+other means of transport, or any other application in which a failure,
+delay or error of the Software could lead to death, personal injury, or
+severe physical, property or environmental damage ("High-Risk Use"). You
+must not use the Software for any High-Risk Use. Any such use is at your
+sole risk.
+
+8. NO CERTIFICATION; TRADEMARKS
+
+The Software has not been tested, certified or listed by BACnet
+International, the BACnet Testing Laboratories (BTL), the Modbus
+Organization or any other testing or standards body, and no conformance
+with any standard is claimed or guaranteed.
+
+Modbus is a registered trademark of Schneider Electric USA, Inc. BACnet
+is a registered trademark of ASHRAE. Windows is a trademark of the
+Microsoft group of companies. These and all other trademarks belong to
+their respective owners and are used only to name the protocols and
+systems that the Software works with. The Publisher is not affiliated
+with, and the Software is not endorsed, sponsored or certified by,
+ASHRAE, BACnet International, the Modbus Organization, Schneider
+Electric, Microsoft or any manufacturer of devices.
+
+9. PRIVACY
+
+The Software sends no data to the Publisher or to any other third party.
+It contains no telemetry, analytics or advertising and does not check
+for updates. It communicates only with the devices, networks and servers
+that you configure. Details are in the file PRIVACY.txt.
+
+10. UPDATES AND SUPPORT
+
+The Publisher has no obligation to provide support, maintenance,
+updates, upgrades or fixes, and may change or discontinue the Software
+at any time without notice. Any update that the Publisher makes
+available is governed by this Agreement, unless it comes with a
+different agreement.
+
+11. FEEDBACK
+
+If you send the Publisher suggestions, ideas or other feedback about the
+Software, the Publisher may use them freely and without any obligation
+to you.
+
+12. DISCLAIMER OF WARRANTIES
+
+THE SOFTWARE IS PROVIDED FREE OF CHARGE, "AS IS" AND "AS AVAILABLE",
+WITH ALL FAULTS AND WITHOUT WARRANTY OF ANY KIND. TO THE MAXIMUM EXTENT
+PERMITTED BY APPLICABLE LAW, THE PUBLISHER DISCLAIMS ALL WARRANTIES AND
+CONDITIONS, WHETHER EXPRESS, IMPLIED, STATUTORY OR OTHERWISE, INCLUDING
+ANY IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
+PURPOSE, TITLE, NON-INFRINGEMENT, ACCURACY AND QUIET ENJOYMENT, AND ANY
+WARRANTIES ARISING FROM A COURSE OF DEALING OR USAGE OF TRADE. THE
+PUBLISHER DOES NOT WARRANT THAT THE SOFTWARE WILL MEET YOUR
+REQUIREMENTS, WORK WITHOUT INTERRUPTION OR ERROR, WORK WITH ANY
+PARTICULAR DEVICE, SYSTEM OR NETWORK, OR BE SECURE OR FREE OF HARMFUL
+COMPONENTS, OR THAT ANY VALUE THAT IT READS, CONVERTS OR WRITES WILL BE
+CORRECT OR TIMELY. YOU BEAR THE ENTIRE RISK AS TO THE QUALITY,
+PERFORMANCE AND RESULTS OF THE SOFTWARE. NO ADVICE OR INFORMATION,
+WHETHER ORAL OR WRITTEN, CREATES ANY WARRANTY.
+
+13. LIMITATION OF LIABILITY
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT WILL THE
+PUBLISHER BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL,
+CONSEQUENTIAL, EXEMPLARY OR PUNITIVE DAMAGES, OR FOR ANY LOSS OF DATA,
+PROFITS, REVENUE, PRODUCTION, ENERGY, BUSINESS OR GOODWILL, DOWNTIME OR
+BUSINESS INTERRUPTION, COST OF SUBSTITUTE GOODS OR SERVICES, DAMAGE TO
+OR MALFUNCTION OF EQUIPMENT, MACHINERY, BUILDINGS, BUILDING SYSTEMS OR
+OTHER PROPERTY, OR PERSONAL INJURY, ARISING OUT OF OR RELATING TO THIS
+AGREEMENT OR THE SOFTWARE, OR TO THE USE OF OR THE INABILITY TO USE THE
+SOFTWARE, HOWEVER CAUSED AND UNDER ANY THEORY OF LIABILITY, WHETHER
+CONTRACT, TORT (INCLUDING NEGLIGENCE), STRICT LIABILITY, PRODUCT
+LIABILITY OR OTHERWISE, EVEN IF THE PUBLISHER HAS BEEN ADVISED OF THE
+POSSIBILITY OF SUCH DAMAGES. THE PUBLISHER'S TOTAL LIABILITY ARISING OUT
+OF OR RELATING TO THIS AGREEMENT OR THE SOFTWARE WILL NOT EXCEED THE
+GREATER OF THE AMOUNT THAT YOU PAID FOR THE SOFTWARE AND TEN U.S.
+DOLLARS (US$10). THESE LIMITATIONS APPLY EVEN IF A REMEDY FAILS OF ITS
+ESSENTIAL PURPOSE.
+
+14. JURISDICTIONS THAT DO NOT ALLOW THESE LIMITATIONS
+
+Some jurisdictions do not allow the exclusion of certain warranties or
+the limitation of certain damages, so some of the exclusions and
+limitations above may not apply to you. Where they do not apply, the
+Publisher's warranties and liability are limited to the smallest extent
+that the law permits. Nothing in this Agreement excludes or limits any
+liability that cannot be excluded or limited under applicable law.
+
+15. INDEMNIFICATION
+
+To the extent permitted by law, you will defend, indemnify and hold
+harmless the Publisher from and against all claims, damages, losses,
+liabilities, costs and expenses (including reasonable attorneys' fees)
+arising out of or relating to your use of the Software, your
+installation or configuration of it, your breach of this Agreement, or
+your violation of any law or of any right of a third party, including
+claims by your customers or by other persons for damage caused by
+equipment that the Software is connected to.
+
+16. TERMINATION
+
+This Agreement is effective until terminated. It terminates
+automatically, without notice, if you fail to comply with any of its
+terms. You may terminate it at any time by deleting all copies of the
+Software. When this Agreement terminates, you must stop using the
+Software and delete all copies of it. Sections 3 to 5, 7, 8 and 11 to 21
+survive termination.
+
+17. EXPORT CONTROL
+
+You must comply with all export control and economic sanctions laws that
+apply to the Software, including those of the United States. You
+represent that you are not located in a country, and are not a person,
+to which the export of the Software is prohibited by those laws.
+
+18. U.S. GOVERNMENT END USERS
+
+The Software is "commercial computer software" and its documentation is
+"commercial computer software documentation", as those terms are used in
+48 C.F.R. 2.101, 12.212 and 227.7202. U.S. Government end users acquire
+the Software only with the rights set out in this Agreement.
+
+19. GOVERNING LAW AND VENUE
+
+This Agreement, and any dispute arising out of or relating to it or to
+the Software, is governed by the laws of the Commonwealth of
+Pennsylvania, United States of America, without regard to its
+conflict-of-laws rules. The United Nations Convention on Contracts for
+the International Sale of Goods does not apply. Any such dispute must be
+brought exclusively in the state or federal courts located in the
+Commonwealth of Pennsylvania, and you consent to the personal
+jurisdiction of, and venue in, those courts. The Publisher may
+nevertheless seek injunctive relief in any court of competent
+jurisdiction to protect its intellectual property.
+
+20. GENERAL
+
+This Agreement is the entire agreement between you and the Publisher
+about the Software and supersedes any earlier agreement or understanding
+about it. If any provision of this Agreement is held to be
+unenforceable, it will be enforced to the maximum extent possible and
+the other provisions remain in full force. A failure or delay in
+enforcing a provision is not a waiver of it. You may not assign or
+transfer this Agreement or your rights under it; the Publisher may. This
+Agreement is written in English; a translation is provided for
+convenience only, and the English text governs. Headings are for
+convenience only. The Publisher may publish new versions of this
+Agreement; a new version applies to the versions of the Software that it
+comes with.
+
+21. CONTACT
+
+MS
+E-mail: ms.nova61@icloud.com
