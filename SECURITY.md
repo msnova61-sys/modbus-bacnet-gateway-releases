@@ -16,7 +16,7 @@ Only the latest release is supported. Fixes are published as a new release on th
 
 ## Using the gateway safely
 
-- **Download it only from this repository's releases**, and check the files against `SHA256SUMS`.
+- **Download it only from this repository's releases**, and check the files against the SHA-256 values in the release notes.
 - **Keep the user interface on this computer** (the default) unless you need access from elsewhere. Before you open it to the network (*Settings → Web access*), create users with passwords, and switch HTTPS on.
 - **Protect the Modbus and BACnet networks.** Neither protocol has passwords of its own: anyone who reaches the gateway's Modbus server or BACnet port can read and, where you allow writing, write values. Keep these networks separate from the office network and the internet, with a firewall or VLANs.
 - **Allow writing only where it is needed**, and try new settings on a test setup before you use them with equipment in operation.

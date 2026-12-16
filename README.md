@@ -69,7 +69,7 @@ You need **64-bit Windows 10 or 11** (x64) and a web browser. For RS485, a USB-R
 1. Open the [latest release](../../releases/latest) and download one of:
    - `modbus-bacnet-gateway_<version>_windows_amd64_setup.exe`: the **installer**, with Start menu shortcut, firewall rule and, if you like, the Windows service;
    - `modbus-bacnet-gateway_<version>_windows_amd64.exe`: the **program alone**, which runs without installation.
-2. Optionally, check the download against `SHA256SUMS` in the release. In PowerShell:
+2. Optionally, check the download against the SHA-256 values in the release notes (also in the `…_SHA256SUMS.txt` file of the release). In PowerShell:
    ```powershell
    Get-FileHash .\modbus-bacnet-gateway_0.7.0_windows_amd64_setup.exe -Algorithm SHA256
    ```
@@ -81,7 +81,7 @@ The [user guide](USER-GUIDE.md) explains every page, the Windows service, remote
 
 The program and its installer are **not code-signed yet**, so Windows may be cautious about them:
 
-- **Microsoft Defender SmartScreen** may show *Windows protected your PC*. Make sure that you downloaded the file from this page and that its SHA-256 matches `SHA256SUMS`, then choose **More info → Run anyway**.
+- **Microsoft Defender SmartScreen** may show *Windows protected your PC*. Make sure that you downloaded the file from this page and that its SHA-256 matches the value in the release notes, then choose **More info → Run anyway**.
 - **Smart App Control** (Windows 11) may block the unsigned installer (*An Application Control policy has blocked this file*). Please do not switch Smart App Control off for it: use the program alone (`…_windows_amd64.exe`) instead, which needs no installation.
 
 ## Before you connect equipment
@@ -116,7 +116,7 @@ Questions, suggestions and reports are welcome by e-mail. Support is given when 
 
 **Kurulum:** [Son sürüm](../../releases/latest) sayfasından `…_windows_amd64_setup.exe` (kurulum) veya `…_windows_amd64.exe` (kurulumsuz program) dosyasını indirin ve çalıştırın. Tarayıcıda `http://127.0.0.1:8503` açılır; lisans sözleşmesini kabul edin, dili sağ üstteki küre düğmesinden Türkçe yapın ve **Demoyu dene** ile donanımsız deneyin.
 
-**Windows uyarısı:** Dosyalar henüz kod imzalı değildir. SmartScreen uyarı verirse dosyanın bu sayfadan indirildiğini ve SHA-256 değerinin `SHA256SUMS` ile aynı olduğunu kontrol edip **Ek bilgi → Yine de çalıştır** seçin. Akıllı Uygulama Denetimi kurulum dosyasını engellerse onu kapatmayın; kurulumsuz `.exe` dosyasını kullanın.
+**Windows uyarısı:** Dosyalar henüz kod imzalı değildir. SmartScreen uyarı verirse dosyanın bu sayfadan indirildiğini ve SHA-256 değerinin sürüm notlarındaki değerle aynı olduğunu kontrol edip **Ek bilgi → Yine de çalıştır** seçin. Akıllı Uygulama Denetimi kurulum dosyasını engellerse onu kapatmayın; kurulumsuz `.exe` dosyasını kullanın.
 
 **Önemli:** Gateway bağladığınız cihazlara değer yazar. Her yeni ayarı önce bir test düzeneğinde deneyin ve programı can güvenliği sistemlerinde veya kritik işlevlerde kullanmayın. Program olduğu gibi, garanti verilmeden sunulur; ayrıntılar [lisans sözleşmesindedir](LICENSE.txt) (İngilizce metin geçerlidir).
 
